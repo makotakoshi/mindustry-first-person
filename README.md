@@ -4,6 +4,9 @@ Play Mindustry from your unit's eyes. Press **F6** in any game to switch between
 
 Everything is built from the game's own sprites and drawing code, so **every block, unit, bullet and effect from every mod works automatically**: no 3D models needed.
 
+> **Desktop only.** Windows recommended. Linux and macOS are untested: there you look around by dragging with the
+> right mouse button. **Does not work on Android** (the mod ships a desktop-only jar).
+
 - **Game version:** Mindustry v160.8 (Java mod, desktop)
 - **Client-side:** only changes your own view and controls; works in multiplayer without others installing it.
 - **Status:** early (0.x). Expect rough edges.
@@ -37,7 +40,8 @@ Everything is built from the game's own sprites and drawing code, so **every blo
 
 ## Known limitations
 
-- Mouse capture uses the Windows API. On Linux and macOS the mod falls back to looking around by dragging with the right mouse button.
+- Desktop only; no Android build.
+- Mouse capture uses the Windows API. On Linux and macOS the mod falls back to looking around by dragging with the right mouse button (untested).
 - Effects that are meant to lie on the ground may stand upright; some modded lasers with custom drawing look odd.
 - Mech legs don't animate; turrets with fully custom drawing may show an incomplete head.
 

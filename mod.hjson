@@ -2,8 +2,8 @@ displayName: "First Person"
 name: "first-person"
 author: "makotakoshi"
 main: "fp.FpMod"
-description: "Play Mindustry in first person. Press F6 in a game to switch between the normal view and a 3D view from your unit's eyes.\n\nWASD moves where you look, the mouse turns your view, left click shoots. Hold Left Alt to free the mouse for menus and to pick a block from the build menu; release it and left click places the block in 3D, R rotates, right click deconstructs, middle click copies a block.\n\nThe world is built from the game's own sprites, so every block and unit from every mod works: live animated block tops, 3D turret heads and units, bullets, lasers and explosions in 3D, and a combat HUD. Client-side only: works in multiplayer without others needing it. Mouse capture is Windows-only (elsewhere, drag with the right mouse button).\n\nMade for fun with Claude (Anthropic's AI). A rough base: fork it and add your own 3D models and ideas."
-version: "0.5.0"
+description: "[scarlet]Desktop only[]: Windows recommended; Linux/Mac untested (look around by dragging with the right mouse button); does NOT work on Android.\n\nPlay Mindustry in first person. Press F6 in a game to switch between the normal view and a 3D view from your unit's eyes.\n\nWASD moves where you look, the mouse turns your view, left click shoots. Hold Left Alt to free the mouse for menus and to pick a block from the build menu; release it and left click places the block in 3D, R rotates, right click deconstructs, middle click copies a block.\n\nThe world is built from the game's own sprites, so every block and unit from every mod works: live animated block tops, 3D turret heads and units, bullets, lasers and explosions in 3D, and a combat HUD. Client-side only: works in multiplayer without others needing it.\n\nMade for fun with Claude (Anthropic's AI). A rough base: fork it and add your own 3D models and ideas."
+version: "0.5.1"
 minGameVersion: 160.8
 java: true
 hidden: true
